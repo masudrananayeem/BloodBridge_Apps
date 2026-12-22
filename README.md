@@ -3,7 +3,7 @@
 \<p align="center">
 &#x20; \<h2 align="center">BloodBridge\</h2>
 &#x20; \<p align="center">
-&#x20;   \<b>Donate Blood, Save Lives ❤️\</b>
+&#x20;   \<b>Donate Blood, Save Lives \</b>
 &#x20; \</p>
 &#x20; \<p align="center">
 &#x20;   Connecting Blood Donors with People in Need.
